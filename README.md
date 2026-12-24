@@ -1,5 +1,9 @@
 ![Profile Cover Banner](./github_cover.jpeg)
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=0F766E&center=true&vCenter=true&width=650&lines=Software+Developer+-+AI+%40+Siemens;Building+Agentic+AI+solutions+for+FUSE;Published+at+IEEE+SCAM%2C+MSR+%26+ICCIT" alt="Typing animation" />
+</p>
+
 # 👋 Hi there! I'm Suborno Deb Bappon
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-SubornoDebBappon-blue)](https://linkedin.com/in/suborno-deb-bappon)
