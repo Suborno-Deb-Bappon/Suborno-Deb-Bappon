@@ -10,23 +10,23 @@
 
 ## 🚀 About Me
 
-- 💼 Working as a Software Developer - AI at **Siemens**.  
-- 🤖 Designing and Developing AI-driven intelligent systems for Electronic Design Automation.
+- 💼 Working as a Software Developer - AI at [**Siemens**](https://www.siemens.com/en-us/solutions/electronic-design-automation/eda-ai/).  
+- 🤖 Designing and Developing **Generative & Agentic AI** solutions for [**FUSE**](https://www.siemens.com/en-us/products/fuse-eda-ai-system/), Siemens's next generation Electronic Design Automation (EDA) platform.
+- 🛠️ Core technical expertise in **MCP Infra, Sub-Agents, Agent Skills, Registry, and RAG**.
 - 🎓 Completed M.Sc. in Computer Science (specialization in **AI for Software Engineering**) at **University of Saskatchewan**.  
 - 💻 Passionate about **Problem-solving, AI4SE, Agentic SE, and Mining Software Repositories**.  
-- 👨‍🏫 Developer, Educator & Mentor with experience in both academia and industry.  
+- 👨‍🏫 Developer, Educator & Mentor with experience in both industry and academia.  
 
 ---
 
 ## 🛠️ Technical Stack
 
 - **Languages**: Python, SQL, C, C++, JavaScript, HTML, CSS
-- **AI**: FastMCP, OpenAI Agents SDK, Crew AI, LangChain
+- **AI**: FastMCP, LangChain, OpenAI Agents SDK, Crew AI
 - **ML/DL**: scikit-learn, PyTorch, TensorFlow
-- **Web Frameworks**: FastAPI, Flask, Django, Gradio    
+- **Frameworks**: FastAPI, Flask, Django    
 - **Data Analytics**: NumPy, Pandas, Matplotlib, Seaborn, PowerBI  
-- **Cloud & Tools**: Azure, AWS, Git, GitHub, GitLab, VS Code, Cursor, Jupyter Lab  
-- **Practices**: Agile (Scrum), TDD, CI/CD  
+- **Cloud & Tools**: AWS, Azure, Git, GitHub, GitLab, VS Code, Cursor, Jupyter Lab  
 
 ---
 
@@ -35,10 +35,6 @@
 - **[Neora: Multi-Agent Rapid Prototyping](https://github.com/Suborno-Deb-Bappon/neora)** — Crew AI-based agentic system for automated software prototyping.
 - **[Repolish: Automated ReadME file generator](https://github.com/Suborno-Deb-Bappon/repolish)** — Crew AI-based agentic system for automated readme.md file generation.
 - **[Farmona: Smart Crop Prediction & Agronomic Analysis](https://github.com/Suborno-Deb-Bappon/farmona)** — Streamlit ML app for precise crop prediction and real-time insights.
-- **[Data Jobs Dashboard](https://github.com/Suborno-Deb-Bappon/Data-Jobs-Dashboard)** — Analyzing 479K+ job postings using Power BI. 
-- **[SQL-based Job Market Analytics](https://github.com/Suborno-Deb-Bappon/Data-Job-Market-Insights)** — SQL-powered insights on job market trends.  
-- **[Patient Waitlist Analytics Dashboard](https://github.com/Suborno-Deb-Bappon/Patient-Waitlist-Analytics-Dashboard)** - Power BI dashboard analyzing NHS patient waitlist trends across 24M+ records
-- **[Coffee Shop Sales Dashboard](https://github.com/Suborno-Deb-Bappon/Coffee-Shop-Sales-Dashboard)** — Excel-based business analytics dashboard.  
 ---
 
 ## 🏆 Achievements
@@ -53,7 +49,7 @@
 
 ## 📝 Publications
 
-Published at top venues like **IEEE SCAM, MSR, ICCIT** covering topics from automated code analysis to explainable AI and sentiment analysis.  
+Published at top venues like **IEEE SCAM, MSR, ICCIT** etc. covering multiple aspects in AI domain.
 👉 Check out my [Google Scholar](https://scholar.google.ca/citations?user=TZ3zj6AAAAAJ&hl=en).  
 
 ---
